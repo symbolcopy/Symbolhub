@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>SymbolHub – Copiar símbolos aesthetic</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    body {
+      background: #0f172a;
+      font-family: sans-serif;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      color: white;
+      margin-bottom: 20px;
+    }
+
+    .symbol {
+      display: inline-block;
+      background: #1e293b;
+      color: white;
+      padding: 14px 18px;
+      margin: 8px;
+      border-radius: 10px;
+      font-size: 20px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .symbol:hover {
+      background: #334155;
+    }
+  </style>
+
+  <script>
+    function copyText(el) {
+      navigator.clipboard.writeText(el.dataset.text);
+      el.innerText = "✓ Copiado";
+      setTimeout(() => {
+        el.innerText = el.dataset.text;
+      }, 800);
+    }
+  </script>
+</head>
+
+<body>
+
+<h1>Copy Symbols</h1>
+
+<div class="symbol" data-text="✧𝓐𝒆𝓼𝓽𝒉𝑒𝓉𝒾𝒸✧" onclick="copyText(this)">
+✧𝓐𝒆𝓼𝓽𝒉𝑒𝓉𝒾𝒸✧
+</div>
+
+<div class="symbol" data-text="𓆩♡𓆪" onclick="copyText(this)">
+𓆩♡𓆪
+</div>
+
+</body>
+</html>
